@@ -1,5 +1,5 @@
 <!DOCTYPE HTML>
-<html>
+<html lang="es">
 	<head>
 		<title>Javier Valseca Portfolio</title>
 		<meta charset="utf-8" />
@@ -8,17 +8,23 @@
 	</head>
 	<body class="is-preload">
 
+		<!-- Language switcher -->
+		<nav class="lang-switch" aria-label="Idioma / Language">
+			<button type="button" data-set-lang="es" lang="es" aria-pressed="true">ES</button>
+			<button type="button" data-set-lang="en" lang="en" aria-pressed="false">EN</button>
+		</nav>
+
 		<!-- Header -->
 		<header id="header">
 			<img class="header-photo" src="images/Javi0.png" alt="" aria-hidden="true" />
 			<div class="inner">
 				<a href="#" class="image avatar">
-					<img src="images/avatar.png" alt="Foto Javier Valseca" />
+					<img src="images/avatar.png" alt="Foto Javier Valseca" data-i18n-attr="alt:header.avatarAlt" />
 				</a>
 				<h1>
 					<strong>Javier Valseca</strong>
 					<br />
-					<span class="subnote">Desarrollador de Videojuegos</span>
+					<span class="subnote" data-i18n="header.role">Desarrollador de Videojuegos</span>
 				</h1>
 				<!-- <a href="cv/" class="button small primary cv-entry-button">Ver CV</a> -->
 			</div>
@@ -39,9 +45,9 @@
 			<!-- About Me -->
 			<section id="one">
 				<header class="major">
-					<h2>Perfil</h2>
+					<h2 data-i18n="about.title">Perfil</h2>
 				</header>
-				<p>
+				<p data-i18n="about.text">
 					Soy un desarrollador de videojuegos con 6 años de experiencia en <strong>Unity y Godot</strong>. <br>
 					Me apasiona tanto el apartado artístico como el técnico de los videojuegos. <br>
 					He trabajado en proyectos propios como <strong>Zenith’s Bizarre Baseball</strong> o <strong>Memento Mori</strong>, game jams con juegos como <strong>Spinning Spider</strong> o <strong>Patrem Omnipotentem</strong>.
@@ -50,36 +56,36 @@
 
 			<!-- Portfolio -->
 			<section id="two">
-				<h2>Proyectos</h2>
+				<h2 data-i18n="projects.title">Proyectos</h2>
 				<div class="row">
 
 					<article class="col-6 col-12-xsmall work-item">
-						<a href="images/game/ZBB.png" class="image fit thumb"><img src="images/game/ZBB.png" alt="Zenith’s Bizarre Baseball screenshot" /></a>
+						<a href="images/game/ZBB.png" class="image fit thumb"><img src="images/game/ZBB.png" alt="Captura de Zenith’s Bizarre Baseball" data-i18n-attr="alt:projects.screenshot" data-i18n-name="Zenith’s Bizarre Baseball" /></a>
 						<h3>Zenith’s Bizarre Baseball</h3>
-						<p>Roguelike twin-stick shooter con mecánicas de bateo. Desarollado en Unity.</p>
-						<a href="https://javipopotter.itch.io/zeniths-bizarre-baseball" class="button small">Página Itch.io</a>
+						<p data-i18n="projects.zbb.desc">Roguelike twin-stick shooter con mecánicas de bateo. Desarrollado en Unity.</p>
+						<a href="https://javipopotter.itch.io/zeniths-bizarre-baseball" class="button small" data-i18n="projects.itch">Página Itch.io</a>
 					</article>
 
 					<article class="col-6 col-12-xsmall work-item">
-						<a href="images/game/MementoMoriPortada.png" class="image fit thumb"><img src="images/game/MementoMoriPortada.png" alt="Memento Mori screenshot" /></a>
+						<a href="images/game/MementoMoriPortada.png" class="image fit thumb"><img src="images/game/MementoMoriPortada.png" alt="Captura de Memento Mori" data-i18n-attr="alt:projects.screenshot" data-i18n-name="Memento Mori" /></a>
 						<h3>Memento Mori</h3>
-						<p>Novela visual en 3D introspectiva y personal. Desarrollado en Unity.</p>
-						<a href="https://javipopotter.itch.io/memento-mori" class="button small">Página Itch.io</a>
+						<p data-i18n="projects.mementoMori.desc">Novela visual en 3D introspectiva y personal. Desarrollado en Unity.</p>
+						<a href="https://javipopotter.itch.io/memento-mori" class="button small" data-i18n="projects.itch">Página Itch.io</a>
 					</article>
 
 					
 					<article class="col-6 col-12-xsmall work-item">
-						<a href="images/game/SpinningSpider.png" class="image fit thumb"><img src="images/game/SpinningSpider.png" alt="Spinning Spider screenshot" /></a>
+						<a href="images/game/SpinningSpider.png" class="image fit thumb"><img src="images/game/SpinningSpider.png" alt="Captura de Spinning Spider" data-i18n-attr="alt:projects.screenshot" data-i18n-name="Spinning Spider" /></a>
 						<h3>Spinning Spider</h3>
-						<p>Un divertido juego arcade endless runner en el que eres una araña. Desarrollado en Unity.</p>
-						<a href="https://diegocaballero.itch.io/spinning-spider" class="button small">Página Itch.io</a>
+						<p data-i18n="projects.spinningSpider.desc">Un divertido juego arcade endless runner en el que eres una araña. Desarrollado en Unity.</p>
+						<a href="https://diegocaballero.itch.io/spinning-spider" class="button small" data-i18n="projects.itch">Página Itch.io</a>
 					</article>
 					
 					<article class="col-6 col-12-xsmall work-item">
-						<a href="images/game/patrem.png" class="image fit thumb"><img src="images/game/patrem.png" alt="Patrem screenshot" /></a>
+						<a href="images/game/patrem.png" class="image fit thumb"><img src="images/game/patrem.png" alt="Captura de Patrem Omnipotentem" data-i18n-attr="alt:projects.screenshot" data-i18n-name="Patrem Omnipotentem" /></a>
 						<h3>Patrem Omnipotentem</h3>
-						<p>Un corto juego de terror psicológico donde exploras una distópica sociedad cuya religión gira entorno a las máquinas. Desarrollado en Godot.</p>
-						<a href="https://erierierieri.itch.io/patrem-omnipotentem" class="button small">Página Itch.io</a>
+						<p data-i18n="projects.patrem.desc">Un corto juego de terror psicológico donde exploras una distópica sociedad cuya religión gira en torno a las máquinas. Desarrollado en Godot.</p>
+						<a href="https://erierierieri.itch.io/patrem-omnipotentem" class="button small" data-i18n="projects.itch">Página Itch.io</a>
 					</article>
 				</div>
 			</section>
@@ -87,54 +93,54 @@
 			<!-- One More Step -->
 			<section id="one-more-step">
 				<h2>One More Step <img class="inline-tech-icon" src="images/icons/godot_icon.png" alt="Godot" /></h2>
-				<a href="https://thisgamblingman.netlify.app" class="play-button" target="_blank" rel="noopener" aria-label="Jugar One More Step">
+				<a href="https://thisgamblingman.netlify.app" class="play-button" target="_blank" rel="noopener" aria-label="Jugar One More Step" data-i18n-attr="aria-label:oms.play">
 					<span class="play-icon" aria-hidden="true"></span>
 				</a>
-				<p>Versión web jugable del proyecto <strong>One More Step</strong>.</p>
+				<p data-i18n="oms.text">Versión web jugable del proyecto <strong>One More Step</strong>.</p>
 			</section>
 
 			<!-- Skills -->
 			<section id="skills">
-				<h2>Skills</h2>
+				<h2 data-i18n="skills.title">Skills</h2>
 				<div class="skills-grid">
 					<div class="skill-item">
-						<img class="skill-icon" src="images/icons/unity_icon.webp" alt="Icono Unity" />
+						<img class="skill-icon" src="images/icons/unity_icon.webp" alt="Icono Unity" data-i18n-attr="alt:skills.icon" data-i18n-name="Unity" />
 						<p class="skill-name">Unity</p>
 					</div>
 					<div class="skill-item">
-						<img class="skill-icon" src="images/icons/godot_icon.png" alt="Icono Godot" />
+						<img class="skill-icon" src="images/icons/godot_icon.png" alt="Icono Godot" data-i18n-attr="alt:skills.icon" data-i18n-name="Godot" />
 						<p class="skill-name">Godot</p>
 					</div>
 					<div class="skill-item">
-						<img class="skill-icon" src="images/icons/c_sharp_icon.png" alt="Icono C Sharp" />
+						<img class="skill-icon" src="images/icons/c_sharp_icon.png" alt="Icono C Sharp" data-i18n-attr="alt:skills.icon" data-i18n-name="C Sharp" />
 						<p class="skill-name">C#</p>
 					</div>
 					<div class="skill-item">
-						<img class="skill-icon" src="images/icons/c++_icon.png" alt="Icono C Plus Plus" />
+						<img class="skill-icon" src="images/icons/c++_icon.png" alt="Icono C Plus Plus" data-i18n-attr="alt:skills.icon" data-i18n-name="C Plus Plus" />
 						<p class="skill-name">C++</p>
 					</div>
 					<div class="skill-item">
-						<img class="skill-icon" src="images/icons/python_icon.png" alt="Icono Python" />
+						<img class="skill-icon" src="images/icons/python_icon.png" alt="Icono Python" data-i18n-attr="alt:skills.icon" data-i18n-name="Python" />
 						<p class="skill-name">Python</p>
 					</div>
 					<div class="skill-item">
-						<img class="skill-icon" src="images/icons/java_icon.png" alt="Icono Java" />
+						<img class="skill-icon" src="images/icons/java_icon.png" alt="Icono Java" data-i18n-attr="alt:skills.icon" data-i18n-name="Java" />
 						<p class="skill-name">Java</p>
 					</div>
 					<div class="skill-item">
-						<img class="skill-icon" src="images/icons/html_css_js_icon.png" alt="Icono HTML CSS JavaScript" />
+						<img class="skill-icon" src="images/icons/html_css_js_icon.png" alt="Icono HTML CSS JavaScript" data-i18n-attr="alt:skills.icon" data-i18n-name="HTML CSS JavaScript" />
 						<p class="skill-name">HTML/CSS/JS</p>
 					</div>
 					<div class="skill-item">
-						<img class="skill-icon" src="images/icons/git_icon.png" alt="Icono Git" />
+						<img class="skill-icon" src="images/icons/git_icon.png" alt="Icono Git" data-i18n-attr="alt:skills.icon" data-i18n-name="Git" />
 						<p class="skill-name">Git</p>
 					</div>
 					<div class="skill-item">
-						<img class="skill-icon" src="images/icons/blender_icon.png" alt="Icono Blender" />
+						<img class="skill-icon" src="images/icons/blender_icon.png" alt="Icono Blender" data-i18n-attr="alt:skills.icon" data-i18n-name="Blender" />
 						<p class="skill-name">Blender</p>
 					</div>
 					<div class="skill-item">
-						<img class="skill-icon" src="images/icons/libresprite_icon.png" alt="Icono LibreSprite" />
+						<img class="skill-icon" src="images/icons/libresprite_icon.png" alt="Icono LibreSprite" data-i18n-attr="alt:skills.icon" data-i18n-name="LibreSprite" />
 						<p class="skill-name">LibreSprite</p>
 					</div>
 				</div>
@@ -142,12 +148,12 @@
 
 			<!-- Contact -->
 			<section id="three">
-				<h2>Contacto</h2>
+				<h2 data-i18n="contact.title">Contacto</h2>
 					<div class="col-4 col-12-small">
 						<ul class="labeled-icons">
 							<li>
-								<h3 class="icon solid fa-home"><span class="label">Location</span></h3>
-								Madrid, España
+								<h3 class="icon solid fa-home"><span class="label" data-i18n="contact.location">Ubicación</span></h3>
+								<span data-i18n="contact.city">Madrid, España</span>
 							</li>
 							<li>
 								<h3 class="icon brands fa-github"><span class="label">Github</span></h3>
@@ -178,6 +184,7 @@
 		</footer>
 
 		<!-- Scripts -->
+		<script src="assets/js/i18n.js"></script>
 		<script src="assets/js/jquery.min.js"></script>
 		<script src="assets/js/jquery.poptrox.min.js"></script>
 		<script src="assets/js/browser.min.js"></script>
